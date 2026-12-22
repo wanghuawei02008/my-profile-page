@@ -1,0 +1,143 @@
+/* 全局设置：让页面在不同屏幕上都舒服 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+  line-height: 1.7;
+  color: #1f2937;
+  background: #f3f6fb;
+}
+
+.page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* 顶部区域 */
+.hero {
+  text-align: center;
+  padding: 36px 24px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 72px;
+  height: 72px;
+  line-height: 72px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 500;
+}
+
+h1 {
+  font-size: 26px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.subtitle {
+  color: #64748b;
+  margin-top: 6px;
+}
+
+.motto {
+  margin: 18px auto;
+  padding: 10px 16px;
+  display: inline-block;
+  background: #eff6ff;
+  color: #1d4ed8;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+/* 按钮 */
+.btn {
+  display: block;
+  margin: 0 auto;
+  padding: 9px 20px;
+  font-size: 14px;
+  font-family: inherit;
+  color: #ffffff;
+  background: #2563eb;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #1d4ed8;
+}
+
+/* 内容卡片 */
+.card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 22px 24px;
+  margin-bottom: 16px;
+}
+
+h2 {
+  font-size: 18px;
+  font-weight: 500;
+  color: #1e40af;
+  margin-bottom: 10px;
+}
+
+/* 兴趣标签 */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tags span {
+  padding: 5px 14px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+/* 列表 */
+.learn-list {
+  padding-left: 20px;
+}
+
+.learn-list li {
+  margin: 6px 0;
+}
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.footer {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 13px;
+  margin-top: 24px;
+}
+
+/* 手机屏幕时缩小间距 */
+@media (max-width: 520px) {
+  .page { padding: 20px 12px; }
+  .hero { padding: 28px 16px; }
+  h1 { font-size: 22px; }
+}

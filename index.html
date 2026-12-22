@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的个人主页</title>
+  <!-- 引用同目录下的样式文件，负责颜色和排版 -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+
+    <!-- 顶部：头像圆圈 + 名字 + 一句话介绍 -->
+    <header class="hero">
+      <div class="avatar">你</div>
+      <h1>你好，我是「你的名字」</h1>
+      <p class="subtitle">九年级学生 · 正在学习网页制作和编程</p>
+      <p id="motto" class="motto">把每天学到的东西，认真记下来。</p>
+      <button id="motto-btn" class="btn" type="button">换一句座右铭</button>
+    </header>
+
+    <!-- 关于我 -->
+    <section class="card">
+      <h2>关于我</h2>
+      <p>
+        把这里改成你自己的介绍：我喜欢什么、擅长什么、最近在琢磨什么。
+        比如：喜欢打篮球、拼乐高、看科普视频，也喜欢把想法做成小网页。
+      </p>
+    </section>
+
+    <!-- 我的兴趣：每个 span 是一个小标签 -->
+    <section class="card">
+      <h2>我的兴趣</h2>
+      <div class="tags">
+        <span>阅读</span>
+        <span>运动</span>
+        <span>音乐</span>
+        <span>编程</span>
+        <span>画画</span>
+      </div>
+    </section>
+
+    <!-- 正在学习：用列表展示 -->
+    <section class="card">
+      <h2>正在学习</h2>
+      <ul class="learn-list">
+        <li>HTML：搭出网页的骨架</li>
+        <li>CSS：给网页穿上漂亮的衣服</li>
+        <li>JavaScript：让网页能响应点击</li>
+        <li>Git 和 GitHub：保存并分享自己的作品</li>
+      </ul>
+    </section>
+
+    <!-- 我的作品：以后做好了，把链接填进来 -->
+    <section class="card">
+      <h2>我的作品</h2>
+      <p>第一个作品就是你现在看到的这个主页。以后每完成一个项目，就在这里加一行链接。</p>
+      <ul class="learn-list">
+        <li><a href="https://github.com/wanghuawei02008/my-profile-page">这个主页的源代码</a></li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <p>这个页面由我自己维护 · 用 HTML + CSS + 一点点 JavaScript 做成</p>
+    </footer>
+
+  </main>
+  <!-- 放在 body 最后，保证页面加载完再执行脚本 -->
+  <script src="script.js"></script>
+</body>
+</html>
